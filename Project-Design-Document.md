@@ -86,8 +86,8 @@ company can get new employee.
 Project will be managed via project manager and team members . 
           For this role he can Divide and determine amount of labor for each team member and assign tasks accordingly so that everybody has equal amount of tasks to perform. He can also co ordinate between team members and. he is also acm problems solvers so he has idea how an online problem solving platform works.
 
-Project manager : Shamim imtiaz ( roll : 47 )
- 
+Project manager : Omar Faruque Abir ( roll : 44 )
+
 tasks related to developing this project will be assigned to the members by the manager. members will ensure accomplishing their tasks and confirm to the manager.Communication can be set up via internet,mobile phone and person to person conversation in jahangirnagar campus area.for web based communication trello,slack and github will be used.
 
 # 6. Project Monitoring & Evaluation
