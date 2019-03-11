@@ -8,7 +8,6 @@
 7. Preliminary studies like how the users will use this platform , restricted accessibility has been performed.Results shows that users like dynamic environment ,sharable codes ,ideas and mobility in solving programing problems.
 
 8. Current knowledge gaps : 
-
    what language will mass users prefer for accessing this platform?  
    
    how users will like to keep track of their progress while solving problem.
