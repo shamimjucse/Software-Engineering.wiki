@@ -12,3 +12,31 @@
 
 ****
 ****
+### As an administrator I want to have control power to ban/confirm any account so that can have control over the user accounts.
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/2.png)
+****
+****
+
+****
+****
+
+****
+****
+
+****
+****
+
+****
+****
+
+****
+****
+
+****
+****
+
+****
+****
+
+****
+****
