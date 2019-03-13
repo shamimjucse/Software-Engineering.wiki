@@ -24,3 +24,7 @@
 
 ### Course information table 3nf
 ![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/course_3nf.PNG.png)
+
+
+### Learner information table 
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/learner.png)
