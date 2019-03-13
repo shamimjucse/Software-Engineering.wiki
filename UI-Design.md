@@ -89,6 +89,10 @@
 ![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/12.png)
 ****
 ****
+### As a guest user I want pages about recent technologies so that I can learn them.
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/25.png)
+****
+****
 ### As a competitor I want to see setter's / other competitor's solutions after the contest so that I can learn newer techniques.
 ![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/13.png)
 ****
