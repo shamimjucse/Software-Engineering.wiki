@@ -67,6 +67,28 @@ One of the most significant advantages of Java is its ability to move easily fro
 6. TextKomodo
 7. Aptana
 8. StudioPHPDesignerCodelobster
+
+****
+****
+# HTML
+
+#### Some tools that are used in HTML:
+
+1. CoffeeCup html editor
+2. KompoZer
+3. Adobe Dreamweaver
+4. CKEditor
+5. Microsoft frontpage
+6. Google webDesigner
+7. HTML-kit
+8. CSE HTML
+9. Adobe PageMill
+10. PageSpinner
+11. Macromedia homesite
+12. HotDog
+13. FirstPage
+14. Adobe GoLive
+
 ***
 ***
 # CSS
