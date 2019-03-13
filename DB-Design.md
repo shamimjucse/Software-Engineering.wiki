@@ -40,3 +40,27 @@
 ### Trainer information table : 
 ![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/trainer.png)
 
+
+### Recruitment information nf2 table : 
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/recruitment_2nf.PNG.png)
+
+### Recruitment information nf1 table : 
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/recruitment__3nf.png)
+
+### Contest information 1nf table : 
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/contest_1nf.PNG)
+
+### Contestant information 2nf table : 
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/contes_2nf.png)
+
+### Contestant information 3nf table : 
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/contes_3nf.png)
+
+### Sponsorship information 1nf table : 
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/sponsorship1nf.PNG.png)
+
+### Sponsorship information 2nf table : 
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/sponsorship2nf.PNG.png)
+
+### Sponsorship information 3nf table : 
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/sponsorship3nf.PNG)
