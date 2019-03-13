@@ -28,7 +28,8 @@
 ![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/3.png)
 ****
 ****
-
+### As an administrator I want to arrange contests so that competitors can participate in them.
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/4.png)
 ****
 ****
 
