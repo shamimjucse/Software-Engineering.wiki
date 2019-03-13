@@ -37,6 +37,25 @@ One of the most significant advantages of Java is its ability to move easily fro
 ****
 ****
 
+# Python
+
+#### Some of tools that are used in python:
+
+1. Atom
+2. Eric
+3. Eclipse
+4. Geany
+5. Koding
+6. Pycharm
+7. Pyscripter
+8. Sublime text
+9. Visual Studio Code
+10. WING IDE
+11. Stani's python editor
+
+****
+****
+
 # PHP
 #### Some of the most important PHP Development Tools are noted here :
 
