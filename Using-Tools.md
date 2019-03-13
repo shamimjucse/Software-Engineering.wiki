@@ -1,6 +1,21 @@
 ****
 ****
 
+# PHP
+Some of the most important PHP Development Tools are noted here :
+
+1. Eclipse
+2. NetBeans
+3.  PHPStorm
+4. NUSphereZend
+5. StudioSublime
+6. TextKomodo
+7. Aptana
+8. StudioPHPDesignerCodelobster
+
+****
+****
+
 # Unit Testing Tools
 UNIT TESTING is a level of software testing where individual units/ components of a software are tested.Unit Testing Tools are used to advance the Unit Testing process.
 
