@@ -13,3 +13,14 @@
 
 ### Problem set information table 3nf
 ![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/problem_set_3nf.png)
+
+### Course information table 1nf
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/course_1_nf.PNG.png)
+
+
+### Course information table 2nf
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/course_2nf.PNG.png)
+
+
+### Course information table 3nf
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/course_3nf.PNG.png)
