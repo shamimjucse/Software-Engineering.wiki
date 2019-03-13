@@ -36,7 +36,8 @@
 ![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/6.png)
 ****
 ****
-
+### As a learner I want blogs about new algorithms and techniques so that I can learn them.
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/7.png)
 ****
 ****
 
