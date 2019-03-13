@@ -69,3 +69,9 @@
 ![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/9.png)
 ****
 ****
+
+### As a sponsorer I want to sponsor competition so that competitors can participate.
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/sponsor.PNG)
+
+****
+****
