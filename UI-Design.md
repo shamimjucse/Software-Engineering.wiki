@@ -75,3 +75,9 @@
 
 ****
 ****
+
+### As a guest user I want to see information about this site so that I can have a basic idea about this site.
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/guestuser.PNG)
+
+****
+****
