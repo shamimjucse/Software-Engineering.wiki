@@ -22,6 +22,11 @@
 
 ****
 ****
+### As a setter I want to see competitors/learners solutions so that I can judge them.
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/judgesolution.PNG)
+
+****
+****
 ### As a trainer I want to run courses online so that learners can enroll in them.
 ![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/19.png)
 ****
