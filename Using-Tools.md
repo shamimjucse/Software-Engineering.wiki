@@ -2,7 +2,7 @@
 ****
 
 # Java
-Some of the most important Java Development Tools are noted here :
+#### Some of the most important Java Development Tools are noted here :
 1. Apache Maven
 2. Eclipse
 3. IntelliJ IDEA
@@ -38,7 +38,7 @@ One of the most significant advantages of Java is its ability to move easily fro
 ****
 
 # PHP
-Some of the most important PHP Development Tools are noted here :
+#### Some of the most important PHP Development Tools are noted here :
 
 1. Eclipse
 2. NetBeans
@@ -54,7 +54,7 @@ Some of the most important PHP Development Tools are noted here :
 
 CSS tools have arisen to help developers and designers create consistent, responsive websites and Web apps across a variety of devices.
 
-Some of the most important CSS tools are noted below:
+#### Some of the most important CSS tools are noted below:
 
 **1. Base:**
 Base is a lightweight CSS preprocessor. it enables designers to write cleaner, well-structured CSS code.
@@ -81,7 +81,7 @@ Bootstrap is a free and open-source front-end Web framework. It contains HTML an
 ***
 # RDBMS ( MySql )
 We note some MySQL tools which can be used in developing our project.
-Some of them are:
+#### Some of them are:
 
 **(1)** HeidiSQL
 
