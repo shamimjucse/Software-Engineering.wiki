@@ -170,6 +170,37 @@ We note some MySQL tools which can be used in developing our project.
 **(12)** NAVICAT
 
 
+****
+****
+# Spring Boot
+Spring Boot makes it easy to create stand-alone, production-grade Spring based Applications that you can "just run".
+
+We take an opinionated view of the Spring platform and third-party libraries so you can get started with minimum fuss. Most Spring Boot applications need very little Spring configuration.
+
+## Features
+1. Create stand-alone Spring applications
+
+2. Embed Tomcat, Jetty or Undertow directly (no need to deploy WAR files)
+
+3. Provide opinionated 'starter' dependencies to simplify your build configuration
+
+4. Automatically configure Spring and 3rd party libraries whenever possible
+
+5. Provide production-ready features such as metrics, health checks and externalized configuration
+
+6. Absolutely no code generation and no requirement for XML configuration
+
+## Advantages
+
+1. Get started in seconds using Spring Initializr
+2. Build anything: REST API, WebSocket, web, streaming, tasks, and more
+3. Simplified security
+4. Rich support for SQL and NoSQL
+5. Embedded runtime support: Tomcat, Jetty, and Undertow
+6. Developer productivity tools such as LiveReload and Auto Restart
+7. Curated dependencies that just work
+8. Production-ready features such as tracing, metrics, and health status
+9. Works in your favorite IDE: Spring Tool Suite, IntelliJ IDEA, and NetBeans
 
 ****
 ****
