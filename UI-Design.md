@@ -81,3 +81,19 @@
 
 ****
 ****
+### As a competitor I want to participate in competitions so that I can develop my skills / to be hired by recruiters.
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/11.png)
+****
+****
+### As a competitor I want to see live rank so that I can compare my rank with other competitors.
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/12.png)
+****
+****
+### As a competitor I want to see setter's / other competitor's solutions after the contest so that I can learn newer techniques.
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/13.png)
+****
+****
+### As a guest user I want to play mini games so that I can spend my leisure.
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/26.png)
+****
+****
