@@ -32,7 +32,8 @@
 ![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/4.png)
 ****
 ****
-
+### As a learner I want to be enrolled in courses so that I can learn.
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/6.png)
 ****
 ****
 
