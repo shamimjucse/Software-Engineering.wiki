@@ -12,6 +12,35 @@ Some of the most important PHP Development Tools are noted here :
 6. TextKomodo
 7. Aptana
 8. StudioPHPDesignerCodelobster
+***
+***
+# CSS
+
+CSS tools have arisen to help developers and designers create consistent, responsive websites and Web apps across a variety of devices.
+
+Some of the most important CSS tools are noted below:
+
+**1. Base:**
+Base is a lightweight CSS preprocessor. it enables designers to write cleaner, well-structured CSS code.
+
+**2. Compass:**
+The Compass CSS is a framework that offers designers cleaner markup, reusable patterns, and ease in creating sprite images, among with other benefits.
+
+**3. Foundation:**
+Foundation was the first CSS framework which is build to help people build responsive sites that work on any device.
+
+**4. Gumby:**
+Gumby has been applied to as a CSS framework. It comes from the flexibility of the framework. It allows for rapid prototyping.
+
+**5. Kube:**
+Kube dubs itself the "professional" CSS framework.
+
+**6. Responsive Grid System:**
+Responsive Grid System is neither a framework nor a boilerplate, but a "quick and easy way" to build responsive websites. It also plugs into existing HTML and CSS.
+
+**7. BootStrap:**
+Bootstrap is a free and open-source front-end Web framework. It contains HTML and CSS-based design templates for typography, forms, buttons, navigation and other interface components, as well as optional JavaScript extensions. Unlike many earlier web frameworks, it concerns itself with front-end development only.
+
 
 ****
 ****
