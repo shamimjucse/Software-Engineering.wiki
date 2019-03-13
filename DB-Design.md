@@ -6,5 +6,5 @@
 ![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/competitor.png)
 
 
-### Competitor information table:
-![](Software-Engineering/Resource/image/problem set 1nf.png)
+### Problem set information table:
+![](https://Software-Engineering/Resource/image/problem set 1nf.png)
