@@ -130,7 +130,3 @@ Contributing organizations:
 4. Asfak-ul Ghani, Roll - 48
 
 ***
-***
-# Course information table (1,2,3 nf) : 
-![Fig : Course Table 1 NF](/home/ubuntu/Pictures/course_1_nf.PNG.png)
-***
