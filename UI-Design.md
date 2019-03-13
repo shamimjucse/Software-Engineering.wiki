@@ -40,7 +40,8 @@
 ![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/7.png)
 ****
 ****
-
+### As a learner I want to solve problems so that I can test and upgrade my abilities.
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/8.png)
 ****
 ****
 
