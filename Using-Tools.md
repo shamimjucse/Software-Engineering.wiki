@@ -118,6 +118,27 @@ Responsive Grid System is neither a framework nor a boilerplate, but a "quick an
 **7. BootStrap:**
 Bootstrap is a free and open-source front-end Web framework. It contains HTML and CSS-based design templates for typography, forms, buttons, navigation and other interface components, as well as optional JavaScript extensions. Unlike many earlier web frameworks, it concerns itself with front-end development only.
 
+****
+****
+
+# JavaScript
+#### Some tools that are used in JavaScript:
+
+1. gulp.js
+2. Webpack
+3. Package manager
+4. npm
+5. Mocha
+6. Lint
+7. AngularJS
+8. Grunt
+9. Browserify
+10. Apache Cordova
+11. JSLint
+12. Text Editor
+13. Sublime text
+14. Atom
+
 ***
 ***
 # RDBMS ( MySql )
