@@ -44,6 +44,7 @@
 ![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/8.png)
 ****
 ****
-
+### As a learner I want suggestions of next topics to learn based on my previous solves so that I can learn those.
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/9.png)
 ****
 ****
