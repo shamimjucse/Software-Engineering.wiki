@@ -39,7 +39,7 @@ One of the most significant advantages of Java is its ability to move easily fro
 
 # Python
 
-#### Some of tools that are used in python:
+#### Some tools that are used in python:
 
 1. Atom
 2. Eric
