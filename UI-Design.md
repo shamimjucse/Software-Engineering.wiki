@@ -24,6 +24,12 @@
 ![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/20.png)
 ****
 ****
+
+### As a trainer I want to write blogs about topics so that learners can learn.
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/blog.PNG)
+
+****
+****
 ### As an administrator I want to maintain site security so that unauthorized accesses are prohibited.
 ![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/3.png)
 ****
