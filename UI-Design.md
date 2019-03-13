@@ -20,7 +20,8 @@
 ![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/19.png)
 ****
 ****
-
+### As a trainer I want to train students in particular institutes so that students can enroll in them.
+![](https://github.com/shamimjucse/Software-Engineering/blob/master/Resource/image/20.png)
 ****
 ****
 
