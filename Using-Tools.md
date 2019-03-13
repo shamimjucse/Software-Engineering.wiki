@@ -1,8 +1,8 @@
 ****
 ****
 
-Java tools:
-
+# Java
+Some of the most important Java Development Tools are noted here :
 1. Apache Maven
 2. Eclipse
 3. IntelliJ IDEA
@@ -17,7 +17,7 @@ Java tools:
 12. Checkstyle
 13. Spring Roo
 
-Advantages:
+#### Advantages:
 
 1. Java is easy to learn.
 Java was designed to be easy to use and is therefore easy to write, compile, debug, and learn than other programming languages.
@@ -28,7 +28,7 @@ This allows you to create modular programs and reusable code.
 3. Java is platform-independent.
 One of the most significant advantages of Java is its ability to move easily from one computer system to another. The ability to run the same program on many different systems is crucial to World Wide Web software, and Java succeeds at this by being platform-independent at both the source and binary levels.
 
-Disadvantages:
+#### Disadvantages:
 
 1. Internet as a whole. Potential huge show-stopper problem. Bandwidth is a limited resource that is easily squandered. ...
 2. Java compiler. Not yet well optimized. Takes more time to compile a large program than a good C++ compiler.
