@@ -56,19 +56,33 @@ The K&R style, which is also called "the one true brace style" in hacker jargon[
 int main(int argc, char *argv[])
 {
     ...
+
     while (x == y) {
+
         something();
         somethingelse();
 
-        if (some_error)
+        if (some_error){
             do_correct();
-        else
+        }
+        else {
             continue_as_usual();
+        }
     }
 
     finalthing();
     ...
 }
+
+Variable declaration 
+variable should follow camale space , example 
+camaleSpace
+firstVariable
+
+Class name declaration
+Class name should start with Capital/Uppercase letter
+
+
 
 Line wrapping
 
