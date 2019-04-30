@@ -48,17 +48,27 @@ The following governs how the elements of a source file are organized:
     equals, hashCode, and toString
 
 Formatting
-Allman style
+K&R style
 
-This style puts the brace associated with a control statement on the next line, indented to the same level as the control statement. Statements within the braces are indented to the next level.
+The K&R style, which is also called "the one true brace style" in hacker jargon[4][5] (abbreviated as 1TBS[6]), is commonly used in C, C++, and other curly brace programming languages. It was the style used in the original Unix kernel, Kernighan and Ritchie's book The C Programming Language, as well as Kernighan and Plauger's book The Elements of Programming Style.
 
-while (x == y)
+
+int main(int argc, char *argv[])
 {
-    something();
-    somethingelse();
-}
+    ...
+    while (x == y) {
+        something();
+        somethingelse();
 
-finalthing();
+        if (some_error)
+            do_correct();
+        else
+            continue_as_usual();
+    }
+
+    finalthing();
+    ...
+}
 
 Line wrapping
 
